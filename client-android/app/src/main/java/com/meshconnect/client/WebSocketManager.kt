@@ -7,27 +7,14 @@ import android.os.Looper
 import org.java_websocket.client.WebSocketClient
 import org.java_websocket.handshake.ServerHandshake
 import java.net.URI
-import javax.net.ssl.SSLContext
-import javax.net.ssl.X509TrustManager
-import javax.net.ssl.TrustManager
-import java.security.cert.X509Certificate
 
 class WebSocketManager(private val context: Context) {
     private var webSocketClient: WebSocketClient? = null
-    private val serverUri = URI("ws://20.86.120.120:8443/ws")
+private val serverUri = URI("ws://20.86.120.120:8081/ws")
     private val handler = Handler(Looper.getMainLooper())
     private val reconnectDelay = 5000L
 
     fun connect() {
-        val trustAllCerts = arrayOf<TrustManager>(object : X509TrustManager {
-            override fun checkClientTrusted(chain: Array<X509Certificate>, authType: String) {}
-            override fun checkServerTrusted(chain: Array<X509Certificate>, authType: String) {}
-            override fun getAcceptedIssuers(): Array<X509Certificate> = arrayOf()
-        })
-
-        val sslContext = SSLContext.getInstance("TLS")
-        sslContext.init(null, trustAllCerts, java.security.SecureRandom())
-
         webSocketClient = object : WebSocketClient(serverUri) {
             override fun onOpen(handshakedata: ServerHandshake) {
                 sendDeviceInfo()
@@ -45,7 +32,6 @@ class WebSocketManager(private val context: Context) {
             }
         }
 
-        webSocketClient?.setSocketFactory(sslContext.socketFactory)
         webSocketClient?.connect()
     }
 
