@@ -1,0 +1,23 @@
+com.meshconnect.client.app-emoji2-views-helper-1.2.0-0 C:\Users\ooo77\.gradle\caches\transforms-3\09f52456176181560d56d9072586a7d5\transformed\emoji2-views-helper-1.2.0\res
+com.meshconnect.client.app-core-ktx-1.12.0-1 C:\Users\ooo77\.gradle\caches\transforms-3\0d26a5d34299e12cbf6ef4921ecf24e2\transformed\core-ktx-1.12.0\res
+com.meshconnect.client.app-core-1.12.0-2 C:\Users\ooo77\.gradle\caches\transforms-3\0d4ffc60e85a7c7f9fbeb27599893adc\transformed\core-1.12.0\res
+com.meshconnect.client.app-emoji2-1.2.0-3 C:\Users\ooo77\.gradle\caches\transforms-3\0ddb9c379c67fcbab722e7078f3a6911\transformed\emoji2-1.2.0\res
+com.meshconnect.client.app-startup-runtime-1.1.1-4 C:\Users\ooo77\.gradle\caches\transforms-3\23c8dec9b033572aaa08768f349b79a6\transformed\startup-runtime-1.1.1\res
+com.meshconnect.client.app-fragment-1.3.6-5 C:\Users\ooo77\.gradle\caches\transforms-3\5ed9bd0069b38e534dfd8200494508d0\transformed\fragment-1.3.6\res
+com.meshconnect.client.app-lifecycle-livedata-core-2.5.1-6 C:\Users\ooo77\.gradle\caches\transforms-3\6060dc550a41b57974cffbd730191713\transformed\lifecycle-livedata-core-2.5.1\res
+com.meshconnect.client.app-appcompat-1.6.1-7 C:\Users\ooo77\.gradle\caches\transforms-3\70631461f10e157e37c3965623f15709\transformed\appcompat-1.6.1\res
+com.meshconnect.client.app-lifecycle-process-2.4.1-8 C:\Users\ooo77\.gradle\caches\transforms-3\76233322e366847b47ab88198fef879e\transformed\lifecycle-process-2.4.1\res
+com.meshconnect.client.app-lifecycle-runtime-2.5.1-9 C:\Users\ooo77\.gradle\caches\transforms-3\7948f90c1a6a0dfb132ea95975ca06a3\transformed\lifecycle-runtime-2.5.1\res
+com.meshconnect.client.app-savedstate-1.2.0-10 C:\Users\ooo77\.gradle\caches\transforms-3\88c460c1d1bb7c60aef535aecba58477\transformed\savedstate-1.2.0\res
+com.meshconnect.client.app-lifecycle-viewmodel-2.5.1-11 C:\Users\ooo77\.gradle\caches\transforms-3\d09d4fc1355c3ee38d0abd8ff2393213\transformed\lifecycle-viewmodel-2.5.1\res
+com.meshconnect.client.app-appcompat-resources-1.6.1-12 C:\Users\ooo77\.gradle\caches\transforms-3\df37f88b85fc3393db7266b3893e0805\transformed\appcompat-resources-1.6.1\res
+com.meshconnect.client.app-annotation-experimental-1.3.0-13 C:\Users\ooo77\.gradle\caches\transforms-3\e9a17e4d78facf388eb36755dc7f28df\transformed\annotation-experimental-1.3.0\res
+com.meshconnect.client.app-activity-1.6.0-14 C:\Users\ooo77\.gradle\caches\transforms-3\f27aa0920cf7a6e3b91a07b8cb64bb07\transformed\activity-1.6.0\res
+com.meshconnect.client.app-lifecycle-viewmodel-savedstate-2.5.1-15 C:\Users\ooo77\.gradle\caches\transforms-3\f38b427cde2d5da78eef07d1d6ecb6e3\transformed\lifecycle-viewmodel-savedstate-2.5.1\res
+com.meshconnect.client.app-debug-16 C:\Users\ooo77\Documents\New project\meshconnect\client-android\app\src\debug\res
+com.meshconnect.client.app-main-17 C:\Users\ooo77\Documents\New project\meshconnect\client-android\app\src\main\res
+com.meshconnect.client.app-pngs-18 C:\Users\ooo77\Documents\New project\meshconnect\client-android\build-android\app\generated\res\pngs\debug
+com.meshconnect.client.app-resValues-19 C:\Users\ooo77\Documents\New project\meshconnect\client-android\build-android\app\generated\res\resValues\debug
+com.meshconnect.client.app-packageDebugResources-20 C:\Users\ooo77\Documents\New project\meshconnect\client-android\build-android\app\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.meshconnect.client.app-packageDebugResources-21 C:\Users\ooo77\Documents\New project\meshconnect\client-android\build-android\app\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.meshconnect.client.app-merged_res-22 C:\Users\ooo77\Documents\New project\meshconnect\client-android\build-android\app\intermediates\merged_res\debug

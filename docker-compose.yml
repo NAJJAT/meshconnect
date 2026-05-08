@@ -1,0 +1,22 @@
+services:
+  server:
+    build:
+      context: ./server
+    env_file:
+      - .env
+    volumes:
+      - ./data:/data
+      - ./logs:/logs
+      - ./certs:/certs:ro
+    ports:
+      - "8443:8443"
+    restart: unless-stopped
+
+  dashboard:
+    build:
+      context: ./dashboard
+    depends_on:
+      - server
+    ports:
+      - "8080:80"
+    restart: unless-stopped

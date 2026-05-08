@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MeshConnect QR Code</title>
+    <script src="https://cdn.jsdelivr.net/npm/qrcodejs@1.0.0/qrcode.min.js"></script>
+    <style>
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: grid;
+        place-items: center;
+        padding: 20px;
+        color: #f1f5f9;
+        background: #0f172a;
+        font-family: "Segoe UI", Tahoma, sans-serif;
+      }
+
+      .card {
+        width: min(460px, 100%);
+        padding: 30px;
+        border: 1px solid #334155;
+        border-radius: 16px;
+        background: #1e293b;
+        text-align: center;
+      }
+
+      #qrcode {
+        margin-top: 20px;
+        display: inline-block;
+        padding: 20px;
+        background: white;
+        border-radius: 8px;
+      }
+
+      a {
+        color: #3b82f6;
+        text-decoration: none;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="card">
+      <h1>MeshConnect</h1>
+      <p>Scan this QR code with your Android device:</p>
+      <div id="qrcode"></div>
+      <p style="margin-top: 20px;">
+        <a href="/app">Or download directly</a>
+      </p>
+    </main>
+
+    <script>
+      new QRCode(document.getElementById("qrcode"), {
+        text: "https://20.86.120.120:8443/app",
+        width: 256,
+        height: 256
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Download MeshConnect</title>
+    <style>
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: grid;
+        place-items: center;
+        padding: 20px;
+        color: #f1f5f9;
+        background: #0f172a;
+        font-family: "Segoe UI", Tahoma, sans-serif;
+      }
+
+      .card {
+        width: min(460px, 100%);
+        padding: 30px;
+        border: 1px solid #334155;
+        border-radius: 16px;
+        background: #1e293b;
+        text-align: center;
+      }
+
+      .btn {
+        display: inline-block;
+        margin-top: 18px;
+        padding: 12px 24px;
+        border-radius: 8px;
+        background: #3b82f6;
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+      }
+
+      code {
+        display: block;
+        margin-top: 18px;
+        padding: 12px;
+        border-radius: 8px;
+        background: #0f172a;
+        word-break: break-all;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="card">
+      <h1>MeshConnect</h1>
+      <p id="message">Detecting your device...</p>
+      <a id="downloadBtn" class="btn" href="/meshconnect-client.apk" download style="display:none">Download APK</a>
+      <div id="instructions" style="display:none">
+        <p>Please open this page on an Android device to download the app.</p>
+        <p>Or scan the QR code below from your Android device:</p>
+        <p><a href="/qr">View QR Code</a></p>
+      </div>
+    </main>
+
+    <script>
+      const isAndroid = /android/i.test(navigator.userAgent);
+      const message = document.getElementById('message');
+      const downloadBtn = document.getElementById('downloadBtn');
+      const instructions = document.getElementById('instructions');
+
+      if (isAndroid) {
+        message.textContent = 'Starting download...';
+        downloadBtn.style.display = 'inline-block';
+        setTimeout(() => {
+          downloadBtn.click();
+        }, 500);
+      } else {
+        message.textContent = 'Please use an Android device to download.';
+        instructions.style.display = 'block';
+      }
+    </script>
+  </body>
+</html>
